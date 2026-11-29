@@ -1,0 +1,15 @@
+Options -Indexes
+RewriteEngine On
+RewriteBase /
+
+DirectoryIndex public/index.php
+
+# Archivos públicos de Montelia
+RewriteRule ^(css|images|js)/(.*)$ public/$1/$2 [L]
+
+# Respetar archivos que realmente existen
+RewriteCond %{REQUEST_FILENAME} -f
+RewriteRule ^ - [L]
+
+# Enviar las visitas al sistema MVC
+RewriteRule ^ public/index.php [L,QSA]
