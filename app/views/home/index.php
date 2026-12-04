@@ -34,14 +34,14 @@
 
         
 
-        <!-- MENU DESPLEGABLE -->
+         <!-- MENU DESPLEGABLE -->
         <nav class="navbar__dropdown" id="navbarMenu">
 
             <a href="#inicio">Inicio</a>
 
             <a href="#postres">Nuestros postres</a>
 
-            <a href="#historia">Nuestra historia</a>
+            <a href="/conocenos">Nuestra historia</a>
 
             <a href="#testimonios">Testimonios</a>
 
@@ -115,7 +115,7 @@
 
 
 
-        <!-- CARACTERISTICAS -->
+        <!-- CARACTERÍSTICAS -->
         <section class="features">
 
             <div class="feature">
@@ -296,7 +296,8 @@
         </section>
 
 
-        <!-- HISTORIA -->
+
+         <!-- HISTORIA -->
         <section class="story" id="historia">
 
             <div class="story__content">
@@ -317,7 +318,7 @@
                     para que disfrutes momentos únicos.
                 </p>
 
-                <a href="#" class="story__button">
+                <a href="/conocenos" class="story__button">
                     CONÓCENOS
                 </a>
 
@@ -333,6 +334,7 @@
             </div>
 
         </section>
+
 
 
         <!-- TESTIMONIOS -->
@@ -376,7 +378,7 @@
 
 
                     <!-- ========================================
-                 BOTON DEJA TU OPINION
+                 BOTÓN DEJA TU OPINIÓN
                  ======================================== -->
 
                     <?php if (isset($_SESSION['usuario'])): ?>

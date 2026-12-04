@@ -101,6 +101,11 @@ $router->get(
 );
 
 $router->get(
+    '/conocenos',
+    'HomeController@conocenos'
+);
+
+$router->get(
     '/postres',
     'PostreController@index'
 );
